@@ -79,22 +79,22 @@
   }
  },
  "me": {
-  "sent": 121,
-  "rejected": 47,
-  "silent": 74,
+  "sent": 167,
+  "rejected": 87,
+  "silent": 80,
   "humanInterviews": 0,
   "aiInterviews": 1,
   "assessments": 2,
-  "companies": 78,
+  "companies": 118,
   "perMonth": [
    {
     "month": "2026-01",
-    "sent": 1,
-    "rejected": 2
+    "sent": 3,
+    "rejected": 3
    },
    {
     "month": "2026-02",
-    "sent": 2,
+    "sent": 1,
     "rejected": 0
    },
    {
@@ -104,43 +104,48 @@
    },
    {
     "month": "2026-04",
-    "sent": 2,
-    "rejected": 0
-   },
-   {
-    "month": "2026-05",
-    "sent": 9,
+    "sent": 1,
     "rejected": 1
    },
    {
-    "month": "2026-06",
-    "sent": 1,
-    "rejected": 3
-   },
-   {
-    "month": "2026-07",
-    "sent": 12,
-    "rejected": 3
-   },
-   {
-    "month": "2026-08",
-    "sent": 13,
+    "month": "2026-05",
+    "sent": 8,
     "rejected": 2
    },
    {
+    "month": "2026-06",
+    "sent": 0,
+    "rejected": 4
+   },
+   {
+    "month": "2026-07",
+    "sent": 11,
+    "rejected": 4
+   },
+   {
+    "month": "2026-08",
+    "sent": 12,
+    "rejected": 4
+   },
+   {
     "month": "2026-09",
-    "sent": 20,
-    "rejected": 9
+    "sent": 22,
+    "rejected": 10
    },
    {
     "month": "2026-10",
-    "sent": 13,
-    "rejected": 11
+    "sent": 15,
+    "rejected": 12
    },
    {
     "month": "2026-11",
-    "sent": 47,
-    "rejected": 16
+    "sent": 62,
+    "rejected": 23
+   },
+   {
+    "month": "2026-12",
+    "sent": 31,
+    "rejected": 24
    }
   ],
   "busiestDay": {
@@ -149,23 +154,23 @@
   },
   "repeat": [
    {
-    "company": "Microsoft",
-    "n": 9
+    "company": "Google",
+    "n": 10
    },
    {
-    "company": "Google",
-    "n": 8
+    "company": "Microsoft",
+    "n": 5
    },
    {
     "company": "Adobe",
-    "n": 7
+    "n": 4
    },
    {
     "company": "LinkedIn",
     "n": 4
    },
    {
-    "company": "Amazon",
+    "company": "Meta",
     "n": 4
    }
   ],
@@ -241,86 +246,58 @@
   }
  ],
  "rej": {
-  "n": 47,
+  "n": 87,
   "phrases": [
    {
     "label": "At this time",
-    "n": 27,
-    "pct": 57
-   },
-   {
-    "label": "Thank you for your time",
-    "n": 24,
-    "pct": 51
+    "n": 56,
+    "pct": 64
    },
    {
     "label": "We wish you the best of luck",
-    "n": 24,
-    "pct": 51
+    "n": 53,
+    "pct": 61
+   },
+   {
+    "label": "Thank you for your time",
+    "n": 51,
+    "pct": 59
    },
    {
     "label": "After careful consideration",
-    "n": 22,
-    "pct": 47
+    "n": 43,
+    "pct": 49
    },
    {
     "label": "We've decided to move forward with other candidates",
-    "n": 17,
+    "n": 31,
     "pct": 36
    },
    {
     "label": "We'll keep your details on file",
-    "n": 14,
+    "n": 26,
     "pct": 30
    },
    {
-    "label": "Your background is impressive, but...",
-    "n": 10,
+    "label": "Candidates who more closely match",
+    "n": 18,
     "pct": 21
    },
    {
-    "label": "Candidates who more closely match",
-    "n": 8,
-    "pct": 17
-   },
-   {
     "label": "We received a high volume of applications",
-    "n": 6,
-    "pct": 13
+    "n": 17,
+    "pct": 20
    },
    {
     "label": "The role is closed / on hold",
-    "n": 2,
-    "pct": 4
+    "n": 7,
+    "pct": 8
+   },
+   {
+    "label": "Your background is impressive, but...",
+    "n": 5,
+    "pct": 6
    }
-  ],
-  "blame": [
-   {
-    "label": "No reason given",
-    "n": 28,
-    "who": "nobody"
-   },
-   {
-    "label": "Someone else was better",
-    "n": 9,
-    "who": "the other candidates"
-   },
-   {
-    "label": "Someone else matched better",
-    "n": 8,
-    "who": "my experience (politely)"
-   },
-   {
-    "label": "Too many people applied",
-    "n": 0,
-    "who": "the economy"
-   },
-   {
-    "label": "The job went away",
-    "n": 2,
-    "who": "the job itself"
-   }
-  ],
-  "feedbackGiven": 0
+  ]
  }
 }

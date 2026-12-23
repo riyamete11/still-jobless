@@ -25,7 +25,7 @@ $("#juniorN").textContent = level("Junior").n;
 $("#staffPct").textContent = Math.round((100 * level("Staff/Lead+").n) / jd.n);
 $("#aiJunior").textContent = level("Junior").aiPct;
 $("#aiLead").textContent = level("Staff/Lead+").aiPct;
-const nov = me.perMonth.at(-1);
+const nov = me.perMonth.find((m) => m.month === "2026-11"); // the peak month the copy talks about
 $("#novN").textContent = nov.sent;
 $("#busyN").textContent = me.busiestDay.n;
 $("#busyDay").textContent = new Date(me.busiestDay.date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long" });
@@ -159,7 +159,7 @@ const runs = {
   },
   inbox: async () => {
     const all = [...envs.children];
-    const idx = all.map((_, i) => i).sort((a, b) => ((a * 37) % 121) - ((b * 37) % 121)).slice(0, me.rejected);
+    const idx = all.map((_, i) => i).sort((a, b) => ((a * 37) % me.sent) - ((b * 37) % me.sent)).slice(0, me.rejected);
     await sleep(500);
     for (const i of idx) { all[i].classList.add("rej"); await sleep(55); }
   },

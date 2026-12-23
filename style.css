@@ -137,7 +137,7 @@ mark { background: var(--red); color: var(--paper); padding: 0 4px; }
 .sw { width: 16px; height: 16px; display: inline-block; border: 2px solid var(--ink); }
 
 /* monthly columns */
-.cols { display: grid; grid-template-columns: repeat(11, 1fr); gap: 8px; align-items: end; margin-bottom: 24px; }
+.cols { display: grid; grid-template-columns: repeat(12, 1fr); gap: 8px; align-items: end; margin-bottom: 24px; }
 .col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
 .col__stack { width: 100%; display: flex; flex-direction: column-reverse; gap: 2px; padding-bottom: 4px; border-bottom: 2px solid var(--ink); }
 .col__blk { height: 3px; background: var(--ink); opacity: 0; }
